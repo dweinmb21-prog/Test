@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mDowód (PWA)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json"> 
+</head>
+<body>
+
+    <div id="password-screen" class="screen active">
+        <div class="password-container">
+            <h1>Zabezpiecz dokument</h1>
+            <p id="password-message">Ustaw swoje hasło, aby chronić dane.</p>
+            <input type="password" id="password-input" placeholder="Wpisz hasło" autocomplete="off">
+            <button id="password-action-button">Utwórz hasło</button>
+            <p class="error-text" id="error-text"></p>
+        </div>
+    </div>
+
+    <div id="document-screen" class="screen hidden">
+        <header class="document-header">
+            <span class="back-link" onclick="logout()">&#x2190; Wróć</span>
+            <h1>mDowód</h1>
+        </header>
+
+        <div class="document-card">
+            <div class="card-content">
+                <img src="avatar.png" alt="Zdjęcie" class="profile-photo"> <div class="data-block">
+                    <p class="data-label">Imię (imiona)</p>
+                    <p class="data-value main-data">MARTA</p>
+                    
+                    <p class="data-label">Nazwisko</p>
+                    <p class="data-value main-data">KOWALSKA</p>
+
+                    <p class="data-label">Obywatelstwo</p>
+                    <p class="data-value">POLSKIE</p>
+
+                    <p class="data-label">Data urodzenia</p>
+                    <p class="data-value">14.07.1991</p>
+
+                    <p class="data-label">Numer PESEL</p>
+                    <p class="data-value">91071427765</p>
+                </div>
+            </div>
+            <div class="validity-status">
+                <span class="check-icon">&#x2713;</span> Dokument ważny
+            </div>
+        </div>
+
+        <div class="document-footer">
+            <div class="footer-item">
+                <span class="footer-icon">🔒</span> Potwierdź swoje dane
+            </div>
+            <div class="footer-item">
+                <span class="footer-icon">📄</span> Dane dowodu osobistego
+            </div>
+            <div class="footer-item">
+                <span class="footer-icon">🛡️</span> Zastrzeż PESEL
+            </div>
+            <div class="footer-item">
+                <span class="footer-icon">...</span> Pozostałe skróty
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
